@@ -51,6 +51,29 @@ const Projects = () => {
           ]
         },
         {
+          img: require('../img/newportfolio.png'),
+          alt: "New Portfolio Website",
+          title: "New Portfolio Website",
+          description: `In developing my new portfolio website, I aimed to create a modern and visually appealing platform that effectively showcases my skills and projects.`,
+          skills: ["React", "Tailwind CSS", "Framer Motion", "TypeScript", "HTML5", "CSS3", "Git and Github", "Figma"],
+          links: [
+            { href: "https://victorleca-portfolio.vercel.app/", label: "View Project" },
+            { href: "https://github.com/vLecaBR/victorleca_portfolio", label: "View Repository" }
+          ]
+        },
+        {
+          img: require('../img/eastqg.png'),
+          alt: "EastQG Mechanical Workshop Website",
+          title: "EastQG Mechanical Website",
+          description: `In development of the EastQG Mechanical Workshop website. This project was developed to enhance my skills in ReactJS and NodeJS while creating a functional template, and using Mercado Livre's API for product listings.`,
+          skills: ["ReactJS", "Styled Components", "JavaScript" , "API", "NodeJS", "HTML5", "CSS3", "Figma"],
+          links: [
+            { href: "https://github.com/vLecaBR/eastqg", label: "View Front-end Repository" },
+            { href: "https://github.com/vLecaBR/eastqg_backend", label: "View Back-end Repository" },
+            { href: "https://eastqg.vercel.app/", label: "View Project" }
+          ]
+        },
+        {
           img: require('../img/sitetec.png'),
           alt: "Technology Athletics Website",
           title: "Technology Athletics Website",
